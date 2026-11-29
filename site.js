@@ -32,7 +32,7 @@
   if(!endpoint){status.textContent='Preview: this form goes live with the site launch. Nothing was sent. To reach the Foundation now, call 863-812-0845 or email rcssf1112@outlook.com.';status.focus();return;}
   const data=new FormData(form);data.append('form',form.dataset.form);data.append('page',location.pathname);Object.entries(source).forEach(([k,v])=>data.append('source_'+k,v));
   btn.disabled=true;status.textContent='Sending…';
-  try{const r=await fetch(endpoint,{method:'POST',body:data});if(!r.ok)throw new Error(r.status);form.reset();status.textContent=form.dataset.form==='listing'?'Thank you. Your tournament is in. The Foundation reviews each listing and will be in touch.':'Thank you. Your message is in, and the Foundation will be in touch soon.';if(window.gtag)gtag('event','generate_lead',{form_name:form.dataset.form});}
+  try{const r=await fetch(endpoint,{method:'POST',body:data,headers:{Accept:'application/json'}});if(!r.ok)throw new Error(r.status);form.reset();status.textContent=form.dataset.form==='listing'?'Thank you. Your tournament is in. Email the flyer to rcssf1112@outlook.com, and the Foundation will review the listing and be in touch.':'Thank you. Your message is in, and the Foundation will be in touch soon.';if(window.gtag)gtag('event','generate_lead',{form_name:form.dataset.form});}
   catch(err){status.textContent='Something went wrong sending this. Please call 863-812-0845 or email rcssf1112@outlook.com.';}
   finally{btn.disabled=false;status.focus();}}));
 
