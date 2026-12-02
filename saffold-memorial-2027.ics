@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//T-Time//EN
+BEGIN:VEVENT
+UID:saffold-memorial-2027@saffoldteetime.com
+DTSTAMP:20261128T000000Z
+DTSTART;TZID=America/New_York:20270508T080000
+DTEND;TZID=America/New_York:20270508T140000
+SUMMARY:5th Annual Robert C. Saffold Sr. Memorial Charity Golf Tournament
+LOCATION:Golf Hammock Country Club\, 2222 Golf Hammock Dr.\, Sebring\, FL 33872
+DESCRIPTION:8:00 AM shotgun start. 4-person scramble. saffoldteetime.com
+END:VEVENT
+END:VCALENDAR

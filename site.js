@@ -39,3 +39,17 @@
  // Phone taps count as leads too.
  document.querySelectorAll('a[href^="tel:"]').forEach(a=>a.addEventListener('click',()=>{if(window.gtag)gtag('event','phone_tap');}));
 })();
+
+(function(){
+ // Countdown to tee time.
+ document.querySelectorAll('[data-countdown]').forEach(el=>{const t=new Date(el.dataset.countdown);const days=Math.ceil((t-new Date())/864e5);if(days>0)el.insertAdjacentHTML('afterbegin','<b>'+days+' days to tee time</b> · ');});
+ // Checkout example: live total, teammates field, and a plain note on submit.
+ const co=document.querySelector('.checkout-form');
+ if(co){const total=co.querySelector('#order-total'), team=co.querySelector('.team-names');
+  function upd(){const r=co.querySelector('input[name=entry]:checked');total.textContent=r.value==='0'?'The Foundation follows up':'$'+r.value;team.hidden=r.dataset.label!=='Team of four';co.querySelector('.pay-btn').textContent=r.value==='0'?'Request sponsor options':'Pay by card';}
+  co.querySelectorAll('input[name=entry]').forEach(r=>r.addEventListener('change',upd));upd();
+  co.addEventListener('submit',e=>{e.preventDefault();const s=co.querySelector('.form-status');s.hidden=false;s.textContent='Example only: no card was charged and nothing was sent. On the live version this opens a secure card payment, then the golfer gets a receipt and the Foundation gets the sign-up instantly.';s.focus();});}
+ // Share button: phone share sheet, or copy the link.
+ const sh=document.querySelector('.share-btn');
+ if(sh)sh.addEventListener('click',async()=>{const data={title:document.title,url:location.href};try{if(navigator.share)await navigator.share(data);else{await navigator.clipboard.writeText(location.href);sh.textContent='Link copied';}}catch(e){}});
+})();
