@@ -215,6 +215,7 @@ body.ttime{font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0,"
 /* Round foundation emblem (Robert, Dec 3 2026) */
 .rsf-card{background:transparent;padding:0;text-align:center}.rsf-card img{width:100%;max-width:300px;height:auto;margin:0 auto;display:block}
 .footer .footer-rsf{background:transparent;padding:0}.footer .footer-rsf img{width:110px;max-width:110px;height:auto}
+.event-info .event-cause{font-size:12px;color:var(--ink);margin-top:8px}.event-cause>span{font-size:9px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-right:6px}.flyer-caption .flyer-cause{font-size:11px;color:var(--accent);font-weight:600}
 
 /* ---- Option B: example add-ons ---- */
 .vision-banner{background:var(--gold);color:#0c0c0c;font-size:13px}
