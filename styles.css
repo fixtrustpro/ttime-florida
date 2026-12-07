@@ -148,7 +148,7 @@ body.ttime{background:var(--bg)}
 /* Hero: the flyer reel runs behind the headline. */
 .ttime-film{min-height:min(84vh,740px)}
 .ttime-film .film{opacity:.0}.ttime-film.film-ready .film{opacity:1}
-.ttime-film .scrim{background:linear-gradient(90deg,rgba(7,7,7,.97) 0%,rgba(7,7,7,.9) 34%,rgba(7,7,7,.45) 66%,rgba(7,7,7,.2) 100%),linear-gradient(180deg,rgba(7,7,7,.2) 0%,rgba(7,7,7,0) 40%,rgba(7,7,7,.85) 100%)}
+.ttime-film .scrim{background:linear-gradient(90deg,rgba(7,7,7,.82) 0%,rgba(7,7,7,.66) 34%,rgba(7,7,7,.2) 66%,rgba(7,7,7,0) 100%),linear-gradient(180deg,rgba(7,7,7,.1) 0%,rgba(7,7,7,0) 40%,rgba(7,7,7,.7) 100%)}
 .ttime-film h1{font-size:clamp(50px,6.4vw,92px);line-height:.95;max-width:760px;margin:0 0 24px}
 .ttime-film h1 em{color:var(--gold)}
 .hero-lede{max-width:470px;font-size:17px;color:#e5dfcf}
@@ -208,7 +208,7 @@ textarea{width:100%}
 @media(max-width:760px){.ttime-brand img{height:58px}}
 @media(max-width:520px){.ttime-brand img{height:52px}}
 .fact-grid dd{text-wrap:balance}
-@media(max-width:760px){.ttime-film .motion-toggle{top:14px;bottom:auto;right:14px}.ttime-film .scrim{background:linear-gradient(180deg,rgba(7,7,7,.55) 0%,rgba(7,7,7,.8) 45%,rgba(7,7,7,.95) 100%)}.ttime-film .hero-in{padding-top:70px}}
+@media(max-width:760px){.ttime-film .motion-toggle{top:14px;bottom:auto;right:14px}.ttime-film .scrim{background:linear-gradient(180deg,rgba(7,7,7,.3) 0%,rgba(7,7,7,.6) 45%,rgba(7,7,7,.88) 100%)}.ttime-film .hero-in{padding-top:70px}}
 body.ttime{font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0,"dlig" 0}
 .footer .footer-rsf{display:inline-block;width:auto;max-width:260px}.footer .footer-rsf img{width:100%;max-width:240px;height:auto}
 .ttime-film h1{max-width:620px}
